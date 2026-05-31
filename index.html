@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Commerce Product Scraper</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🛒 Product Data Scraper Dashboard</h1>
+
+    <button id="themeToggle">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Scrape Product</h2>
+
+        <input
+            type="text"
+            id="urlInput"
+            placeholder="Paste Product URL"
+        >
+
+        <button id="scrapeBtn">
+            Extract Product
+        </button>
+
+        <div id="loading" class="hidden">
+            Loading...
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <div class="dashboard">
+
+        <div class="dash-card">
+            <h3>Total Products</h3>
+            <p id="totalProducts">0</p>
+        </div>
+
+        <div class="dash-card">
+            <h3>Average Price</h3>
+            <p id="avgPrice">₹0</p>
+        </div>
+
+        <div class="dash-card">
+            <h3>Highest Rating</h3>
+            <p id="highestRating">0</p>
+        </div>
+
+    </div>
+
+    <div class="controls">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Product..."
+        >
+
+        <select id="sortSelect">
+            <option value="">Sort By</option>
+            <option value="name">Name</option>
+            <option value="price">Price</option>
+            <option value="rating">Rating</option>
+        </select>
+
+        <button id="downloadCSV">
+            Download CSV
+        </button>
+
+    </div>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Image</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Rating</th>
+                <th>Reviews</th>
+                <th>Availability</th>
+            </tr>
+        </thead>
+
+        <tbody id="tableBody"></tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
